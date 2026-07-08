@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Qhapaq - Ropa Andina Contemporánea</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- Fuentes de Google -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Alex+Brush&family=Oswald:wght@400;600&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+    <!-- Librería de Iconos Oficiales para las Redes Sociales -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <!-- NAV BAR PRINCIPAL -->
+    <header class="main-header">
+        <div class="nav-container">
+            <div class="logo">QHAPAQ</div>
+            <div class="cart-icon">🛒</div>
+            <nav class="nav-menu">
+                <a href="#home" class="nav-link active" onclick="smoothScroll(event, 'home')">HOME</a>
+                <a href="#quienes-somos" class="nav-link" onclick="smoothScroll(event, 'quienes-somos')">HISTORIA</a>
+                <a href="#catalogo" class="nav-link" onclick="smoothScroll(event, 'catalogo')">CATÁLOGO</a>
+                <a href="#nuevo" class="nav-link" onclick="smoothScroll(event, 'nuevo')">NUEVO</a>
+                <a href="#contacto" class="nav-link" onclick="smoothScroll(event, 'contacto')">CONTACTO</a>
+            </nav>
+            <div class="search-bar">
+                <input type="text" placeholder="Buscar en Qhapaq...">
+            </div>
+            <div class="auth-buttons" id="auth-box">
+                <button class="btn-login">LOG IN</button>
+                <button class="btn-signup">SIGN UP</button>
+            </div>
+        </div>
+    </header>
+
+    <!-- SECCIÓN: HOME -->
+    <section id="home" class="page-section-block">
+        <!-- Banner con imagen de fondo de mantos andinos tejidos tradicionales -->
+        <div class="hero-banner" style="background-image: linear-gradient(rgba(0,0,0,0.2), rgba(0,0,0,0.2)), url('https://images.pexels.com/photos/29298932/pexels-photo-29298932.jpeg');">
+            <button class="slider-arrow prev">‹</button>
+            <div class="hero-text">
+                <h1>Producto</h1>
+                <p>Producto nuevo</p>
+                <button class="btn-ver" onclick="document.getElementById('nuevo').scrollIntoView({behavior: 'smooth'})">Ver</button>
+            </div>
+            <button class="slider-arrow next">›</button>
+        </div>
+        
+        <div class="categories-container">
+            <div class="category-card">
+                <h3>Mujer</h3>
+                <div class="product-img-box">
+                    <!-- Modelo vistiendo una manta y sombrero tradicional andino -->
+                    <img src="https://www.solalpaca.com/cdn/shop/files/20277-C003_1.jpg?v=1757009802&width=800" alt="Moda Andina Mujer">
+                </div>
+            </div>
+            <div class="category-card">
+                <h3>Hombre</h3>
+                <div class="product-img-box">
+                    <!-- Detalle de poncho y texturas andinas tradicionales masculinas -->
+                    <img src="https://www.solalpaca.com/cdn/shop/files/20280-C001_1.jpg?v=1757009732&width=800" alt="Moda Andina Hombre">
+                </div>
+            </div>
+            <div class="category-card">
+                <h3>Accesorios</h3>
+                <div class="product-img-box">
+                    <!-- Bolsos y textiles andinos hechos a mano -->
+                    <img src="https://solalpaca.pe/cdn/shop/files/19127C001_84fa7f79-9179-4588-a35e-0fb33409e6fc.jpg?v=1761837658&width=800" alt="Accesorios y Textiles Andinos">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECCIÓN: HISTORIA - QUIENES SOMOS -->
+    <section id="quienes-somos" class="page-section-block sectional-separator">
+        <h2 class="script-title">Quienes somos</h2>
+        <div class="text-block">
+            <p><strong>QHAPAQ</strong> es una marca peruana de ropa andina que nace con el propósito de preservar, valorar y compartir la riqueza cultural de los Andes a través de prendas que combinan tradición, identidad y diseño contemporáneo. Nuestro nombre proviene del idioma quechua y significa "ALTO VALOR", un concepto que representa la esencia de nuestra marca: reconocer el valor de nuestras raíces, de las personas que mantienen vivas las técnicas textiles ancestrales y de cada historia que se refleja en nuestras prendas.</p>
+            <p>En QHAPAQ creemos que la ropa no solo cumple la función de vestir, sino que también puede transmitir cultura, orgullo e historia. Cada colección está inspirada en los paisajes andinos, los colores de la naturaleza, las montañas, las festividades y los símbolos que forman parte de la identidad peruana. Nuestro objetivo es reinterpretar estos elementos en diseños modernos, cómodos y versátiles, para que puedan ser usados en el día a día sin perder su esencia tradicional.</p>
+        </div>
+        <div class="large-image-box">
+            <!-- Imagen panorámica de un mercado de artesanías y prendas andinas tradicionales -->
+            <img src="https://images.pexels.com/photos/28346342/pexels-photo-28346342.jpeg" alt="Mercado de Artesanías Andinas">
+        </div>
+        <div class="text-block">
+
+            <p>Trabajamos de la mano con artesanos y confeccionistas que cuentan con años de experiencia en el arte textil. Gracias a su dedicación, conocimientos y habilidad, cada prenda refleja un trabajo minucioso que respeta las técnicas heredadas de generación en generación. Valoramos profundamente su esfuerzo, porque son ellos quienes convierten cada diseño en una pieza única llena de significado.</p>
+
+            <p>Además de ofrecer productos de calidad, buscamos generar un impacto positivo en las comunidades con las que trabajamos. Promovemos el comercio justo, fomentamos el desarrollo del talento local y apoyamos la conservación de las tradiciones textiles que forman parte del patrimonio cultural del Perú. Creemos que preservar estas costumbres es una forma de fortalecer nuestra identidad y darles continuidad a través de las nuevas generaciones.</p>
+
+            <p>Cada material es cuidadosamente seleccionado para brindar comodidad, resistencia y durabilidad, permitiendo que nuestras prendas acompañen a quienes las usan durante mucho tiempo. Nos esforzamos por mantener altos estándares de calidad en cada etapa del proceso, desde el diseño hasta la confección y los acabados finales.</p>
+
+            <p>En QHAPAQ queremos que cada cliente viva una experiencia diferente al elegir una de nuestras prendas. Más que comprar ropa, buscamos que lleven consigo una parte de la cultura andina, una historia tejida con dedicación y un símbolo del enorme valor que representa nuestro legado.</p>
+
+            <p>Porque para nosotros, el verdadero lujo no está en seguir tendencias pasajeras, sino en vestir con identidad, respetar nuestras raíces y reconocer el alto valor que posee la cultura peruana. Esa es la esencia de QHAPAQ y el compromiso que nos inspira cada día.</p>
+        </div>
+    </section>
+
+    <!-- SECCIÓN: HISTORIA - TRABAJADORES -->
+    <section id="trabajadores" class="page-section-block">
+        <h2 class="script-title">Trabajadores</h2>
+        <div class="team-grid">
+            <!-- Trabajador 1: Artesana local hilando -->
+            <div class="team-card">
+                <div class="team-img-wrapper">
+                    <img src="https://media.istockphoto.com/id/2279027011/photo/smiling-peruvian-artisan-smiling-while-weaving-colorful-textile-on-traditional-loom.jpg?s=612x612&w=is&k=20&c=UHmnHC-ZrZlGQ8CGtJsyBF2PclrhJCOnxOd-7xErNWA=" alt="Artesana Andina Tejiendo">
+                </div>
+                <h4>Rosa Quispe Huamán</h4>
+                <p class="role">57 años</p>
+                <p class="desc">Rosa cuenta con más de 25 años de experiencia en la confección de prendas andinas. Aprendió el arte del tejido desde niña gracias a su madre y sus abuelas. Actualmente lidera el área de tejidos artesanales de QHAPAQ, donde supervisa la calidad y los acabados de cada prenda.</p>
+            </div>
+            <!-- Trabajador 2: Señor de comunidad andina con vestimenta tradicional -->
+            <div class="team-card">
+                <div class="team-img-wrapper">
+                    <img src="https://images.pexels.com/photos/7195926/pexels-photo-7195926.jpeg" alt="Artesano de Comunidad Andina">
+                </div>
+                <h4>Juan Mamani Choque</h4>
+                <p class="role">39 años</p>
+                <p class="desc">Especialista en corte y confección de prendas tradicionales. Juan combina técnicas textiles heredadas de su familia con procesos modernos para crear ropa resistente y de excelente calidad. Su dedicación ha permitido mantener la esencia de la confección andina en cada colección.</p>
+            </div>
+            <!-- Trabajador 3: Mujer andina experta en textiles tradicionales -->
+            <div class="team-card">
+                <div class="team-img-wrapper">
+                    <img src="https://images.pexels.com/photos/7205812/pexels-photo-7205812.jpeg" alt="Maestra Tejedora Peruana">
+                </div>
+                <h4>Lucía Condori Apaza</h4>
+                <p class="role">31 años</p>
+                <p class="desc">Lucía es experta en bordados y acabados hechos a mano. Se inspira en los colores y formas de la naturaleza andina para elaborar detalles únicos en cada prenda. Su creatividad aporta identidad y personalidad a las colecciones de la marca.</p>
+            </div>
+            <!-- Trabajador 4: Detalle artesanal del trabajo manual de hilado andino -->
+            <div class="team-card">
+                <div class="team-img-wrapper">
+                    <img src="https://images.pexels.com/photos/33397183/pexels-photo-33397183.jpeg" alt="Hilado manual artesanal">
+                </div>
+                <h4>Miguel Ccopa Flores</h4>
+                <p class="role">52 años</p>
+                <p class="desc">Miguel trabaja desde hace más de 20 años en la industria textil artesanal. Es responsable del control de calidad y de la selección de materiales utilizados en la confección. Su experiencia garantiza que cada prenda conserve la autenticidad y la calidad que caracteriza a QHAPAQ.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECCIÓN: CATÁLOGO -->
+    <section id="catalogo" class="page-section-block sectional-separator">
+        <div class="catalog-layout">
+            <aside class="catalog-sidebar">
+                <h3>Catálogo</h3>
+                <ul class="filter-group">
+                    <li><strong>Chompas</strong></li>
+                    <li class="active-filter">Mujer</li><li>Hombre</li><li>Unisex</li><li>Niños</li><li>Colección</li>
+                </ul>
+                <ul class="filter-group">
+                    <li><strong>Polos</strong></li>
+                    <li>Mujer</li><li>Hombre</li><li>Unisex</li><li>Niños</li>
+                </ul>
+                <ul class="filter-group">
+                    <li><strong>Gorros</strong></li>
+                    <li>Mujer</li><li>Hombre</li><li>Unisex</li><li>Niños</li>
+                </ul>
+                <ul class="filter-group">
+                    <li><strong>Bufandas</strong></li>
+                    <li>Mujer</li><li>Hombre</li><li>Unisex</li><li>Niños</li><li>Edición limitada</li>
+                </ul>
+                <ul class="filter-group">
+                    <li><strong>Bolsos</strong></li>
+                    <li>Colección</li><li>Edición limitada</li>
+                </ul>
+            </aside>
+            
+            <div class="catalog-grid">
+                <!-- Chompas de Lana / Alpaca -->
+                <div class="catalog-item"><img src="https://solalpaca.pe/cdn/shop/files/21066-C001-3421.jpg?v=1772633671&width=800" alt="Chompa de Alpaca Fina"></div>
+                <div class="catalog-item"><img src="https://solalpaca.pe/cdn/shop/files/21082-C005-3553_171241e3-049c-4676-8176-7e3ef66114d1.jpg?v=1776878163&width=800" alt="Chompa Andina Estilo Invierno"></div>
+                <div class="catalog-item"><img src="https://solalpaca.pe/cdn/shop/files/20022-C004_1.jpg?v=1771866636&width=800" alt="Chompa con Detalles Tejidos"></div>
+                
+                <!-- Polos con patrones étnicos -->
+                <div class="catalog-item"><img src="https://solalpaca.pe/cdn/shop/files/19094C001.jpg?v=1744729464&width=800" alt="Polo con Estampado Étnico"></div>
+                <div class="catalog-item"><img src="https://solalpaca.pe/cdn/shop/files/20278-C003_4.jpg?v=1756999293&width=800" alt="Polo Algodón de Calidad"></div>
+                
+                <!-- Ponchos tradicionales andinos -->
+                <div class="catalog-item"><img src="https://solalpaca.pe/cdn/shop/files/20248-C001_1.jpg?v=1756999113&width=800" alt="Poncho Cusco Tradicional"></div>
+                <div class="catalog-item"><img src="https://solalpaca.pe/cdn/shop/files/19120C001-2_a131c9f9-5d9d-4fd5-a782-2f96b0aff726.jpg?v=1762873703&width=800" alt="Poncho Andino Fino de Alpaca"></div>
+                
+                <!-- Bufandas / Chalinas texturizadas de lana -->
+                <div class="catalog-item"><img src="https://solalpaca.pe/cdn/shop/files/20022-C005-1325.jpg?v=1769789230&width=800" alt="Bufanda de Lana Gruesa"></div>
+                <div class="catalog-item"><img src="https://www.solalpaca.com/cdn/shop/files/20251-C001_3.jpg?v=1757009797&width=800" alt="Chalina Textura Andina"></div>
+                
+                <!-- Bolsos hechos a mano y telares -->
+                <div class="catalog-item"><img src="https://www.solalpaca.com/cdn/shop/files/20337-C001_1.jpg?v=1757009833&width=800" alt="Bolso Andino de Mano"></div>
+                <div class="catalog-item"><img src="https://www.solalpaca.com/cdn/shop/files/18992_C005_3.jpg?v=1778779939&width=800" alt="Bolsos de Telar Artesanal"></div>
+                
+                <!-- Chullos y gorros de lana tradicionales -->
+                <div class="catalog-item"><img src="https://www.solalpaca.com/cdn/shop/files/19617C001_1.jpg?v=1743691813&width=800" alt="Gorro de Lana Invierno"></div>
+                <div class="catalog-item"><img src="https://www.solalpaca.com/cdn/shop/files/19125_C002.jpg?v=1743691806&width=800" alt="Chullo Andino Tradicional"></div>
+                
+                <!-- Variedades de Ropa y Mantos Andinos -->
+                <div class="catalog-item"><img src="https://www.solalpaca.com/cdn/shop/products/1430-03C001_1.jpg?v=1743692216&width=800" alt="Manto de Telar Tradicional"></div>
+                <div class="catalog-item"><img src="https://www.solalpaca.com/cdn/shop/files/SA2324-14TC-C002_1.jpg?v=1748021194&width=800" alt="Colección de Ropa de Lana"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECCIÓN: NUEVO -->
+    <section id="nuevo" class="page-section-block sectional-separator">
+        <h2 class="section-title-new">NUEVO</h2>
+        <div class="new-products-grid">
+            <!-- Producto 1: Chompa -->
+            <div class="new-product-card">
+                <div class="product-img-box-large">
+                    <img src="https://www.solalpaca.com/cdn/shop/files/S15358C009_4.jpg?v=1743692760&width=800" alt="Chompa de Alpaca Inti">
+                </div>
+                <div class="color-swatches">
+                    <span class="swatch-square" style="background-color: #8B1E2F;"></span>
+                    <span class="swatch-square" style="background-color: #5C4033;"></span>
+                </div>
+                <h4>Chompa de Alpaca</h4>
+                <p class="price">S/. 149.00</p>
+                <button class="btn-ver-small">ver</button>
+            </div>
+            <!-- Producto 2: Bufanda -->
+            <div class="new-product-card">
+                <div class="product-img-box-large">
+                    <img src="https://www.solalpaca.com/cdn/shop/products/1430-03C001_2.jpg?v=1743692216&width=800" alt="Bufanda Andina Killa">
+                </div>
+                <div class="color-swatches">
+                    <span class="swatch-square" style="background-color: #0F2C59;"></span>
+                    <span class="swatch-square" style="background-color: #EADBC8;"></span>
+                    <span class="swatch-square" style="background-color: #F8B400;"></span>
+                </div>
+                <h4>Bufanda de Lana Fina</h4>
+                <p class="price">S/. 49.00</p>
+                <button class="btn-ver-small">ver</button>
+            </div>
+            <!-- Producto 3: Poncho -->
+            <div class="new-product-card">
+                <div class="product-img-box-large">
+                    <img src="https://www.solalpaca.com/cdn/shop/files/SA2324-14TC-C002_2.jpg?v=1748021194&width=800" alt="Poncho Tradicional Suyu">
+                </div>
+                <div class="color-swatches">
+                    <span class="swatch-square" style="background-color: #1A4314;"></span>
+                    <span class="swatch-square" style="background-color: #8B1E2F;"></span>
+                </div>
+                <h4>Poncho Andino Imperial</h4>
+                <p class="price">S/. 219.00</p>
+                <button class="btn-ver-small">ver</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECCIÓN / PIE DE PÁGINA: CONTACTO -->
+    <footer id="contacto" class="main-footer">
+        <div class="footer-container">
+            <div class="footer-column">
+                <h3>SOCIAL</h3>
+                <ul class="social-list-icons">
+                    <li><a href="#"><i class="fab fa-instagram icon-ig"></i> @qhapaq_pe</a></li>
+                    <li><a href="#"><i class="fab fa-facebook icon-fb"></i> qhapaq_pe</a></li>
+                    <li><a href="#"><i class="fab fa-tiktok icon-tt"></i> @qhapaq_pe</a></li>
+                    <li><a href="#"><i class="fab fa-pinterest icon-pin"></i> @qhapaq_pe</a></li>
+                    <li><a href="#"><i class="fab fa-whatsapp icon-wa"></i> 999999999</a></li>
+                </ul>
+            </div>
+            <div class="footer-column">
+                <h3>HORARIO</h3>
+                <p><strong>Lunes a Viernes</strong><br>10:00 am - 5:00 pm</p>
+                <p><strong>Sábado y domingo</strong><br>11:00 pm - 3:00 pm</p>
+                <p><strong>Feriados</strong><br>No laborables</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- SCRIPT DE NAVEGACIÓN Y DETECCIÓN ACTIVA -->
+    <script>
+        function smoothScroll(event, targetId) {
+            event.preventDefault();
+            const targetElement = document.getElementById(targetId);
+            if (targetElement) {
+                targetElement.scrollIntoView({ behavior: 'smooth', block: 'start' });
+            }
+        }
+
+        window.addEventListener('scroll', () => {
+            const sections = document.querySelectorAll('section, footer');
+            const navLinks = document.querySelectorAll('.nav-link');
+            let currentSectionId = 'home';
+
+            sections.forEach(section => {
+                const sectionTop = section.offsetTop - 120;
+                if (window.scrollY >= sectionTop) {
+                    currentSectionId = section.getAttribute('id');
+                }
+            });
+
+            if (currentSectionId === 'quienes-somos' || currentSectionId === 'trabajadores') {
+                currentSectionId = 'quienes-somos';
+            }
+
+            navLinks.forEach(link => {
+                link.classList.remove('active');
+                const hrefAttr = link.getAttribute('href').substring(1);
+                
+                if (hrefAttr === currentSectionId || (currentSectionId === 'quienes-somos' && hrefAttr === 'quienes-somos')) {
+                    link.classList.add('active');
+                }
+            });
+
+            const authBox = document.getElementById('auth-box');
+            if (window.scrollY < 400) {
+                authBox.style.opacity = '1';
+                authBox.style.pointerEvents = 'auto';
+            } else {
+                authBox.style.opacity = '0';
+                authBox.style.pointerEvents = 'none';
+            }
+        });
+    </script>
+</body>
+</html>
